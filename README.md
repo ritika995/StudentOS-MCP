@@ -11,4 +11,4 @@
 ![MCP Resources](screenshots/resources.png)
 
 ### 3. MCP Prompts
-![MCP Prompts](screenshots/prompts.png)
+![MCP Prompts](screenshots/prompt.png)
