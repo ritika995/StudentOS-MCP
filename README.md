@@ -5,10 +5,10 @@
 ## Project Screenshots
 
 ### 1. MCP Tools
-![MCP Tools](screenshots/tools.png)
+![MCP Tools](Screenshots/tools.png)
 
 ### 2. MCP Resources
-![MCP Resources](screenshots/resources.png)
+![MCP Resources](Screenshots/resources.png)
 
 ### 3. MCP Prompts
-![MCP Prompts](screenshots/prompt.png)
+![MCP Prompts](Screenshots/prompt.png)
